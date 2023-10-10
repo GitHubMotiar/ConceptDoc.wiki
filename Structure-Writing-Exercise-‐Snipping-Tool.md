@@ -15,19 +15,23 @@ Take any of the following snips:
 * Window Snip
 * Full-Screen Snip
 
-### Example
-_In Snipping Tool, select Mode. In earlier versions of Windows, select the arrow next to the New button. Next, when you choose the kind of snip you want, you’ll see the whole screen change slightly to gray. Then, choosing from anything currently displayed on the screen, select the area of your screen that you want to capture_
-
-![image](https://github.com/GitHubMotiar/ConceptDoc/assets/132157562/70a0e856-6b3c-4870-b0f0-d1a151170ecf)
 
 ### Prerequisites
 Make sure your using Windows 10 operating system to run the application
 
-### Capture a Snip
+### Follow the steps to Capture a Snip
 
 1. After you open Snipping Tool, open the menu that you want to capture.
 2. Press **Ctrl + PrtSc **keys. The entire screen changes to gray including the open menu.
-3. Select **Mode**, or in earlier versions of Windows, select the arrow next to the **New **button. Select the kind of snip you want, and then select the area of the screen capture that you want to capture.
+3. Select **Mode**, or in earlier versions of Windows, select the arrow next to the **New **button.
+
+![image](https://github.com/GitHubMotiar/ConceptDoc/assets/132157562/01347c74-2752-4475-abbf-04b38cdc2d37)
+
+
+4. Select the kind of snip you want, and then select the area of the screen capture that you want to capture.
+
+![image](https://github.com/GitHubMotiar/ConceptDoc/assets/132157562/e8298dc6-62e5-4982-8ca9-35d69bb75fc8)
+
 
 
 When you click on your selected snip, you will see the whole screen changes slightly to grey. Then, select the area of your screen you want to capture.
