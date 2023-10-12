@@ -1,4 +1,4 @@
-# Concept
+# Calculator
 _You can use Calculator application to perform multiple calculations. The app provides Standard, Scientific and Programmer calculator functionality as well as a set of converters between different units of measurement and currencies._
 
 ![image](https://github.com/GitHubMotiar/ConceptDoc/assets/132157562/98db5231-7c25-4be3-9577-130bbaad2316)
