@@ -28,6 +28,8 @@ Open your Calculator Application
 3. Enter the second number
 4. Select = button
 
-
+![image](https://github.com/GitHubMotiar/ConceptDoc/assets/132157562/5b06111f-c582-4285-b87a-5d99fb9b8c5d)
 
 # Reference 
+
+The calculator application in Windows 10 also allows you to [covert currency](https://support.microsoft.com/en-us/windows/convert-currency-with-the-windows-10-calculator-app-e45b7e2c-0ea7-93a0-82a1-e279b170941b) and if you are using the standard mode, you can [keep the calculator window open on top of the other windows](https://support.microsoft.com/en-us/windows/keep-windows-10-calculator-app-window-on-top-914ecdc3-fd12-d10f-0bf7-53132745478e)
