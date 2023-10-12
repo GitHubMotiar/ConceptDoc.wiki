@@ -19,16 +19,24 @@ The Calculator App allows you to:
 # Getting Started 
 
 Prerequisite 
-* Ensure you have windows 11 or newer version installed in your system
+* Ensure your mobile device has the Calculator application installed
 
-## How to Sum up numbers
+## How to Sum up the price of the coffee and sandwich 
 Open your Calculator Application
-1. Enter the first number
+1. Enter the the price of the coffee
 2. Select **+** button
-3. Enter the second number
+3. Enter the price of sandwich
 4. Select = button
 
 ![image](https://github.com/GitHubMotiar/ConceptDoc/assets/132157562/5b06111f-c582-4285-b87a-5d99fb9b8c5d)
+
+# Result
+
+you will see both the prices are added and total value of the items on the screen
+
+![image](https://github.com/GitHubMotiar/ConceptDoc/assets/132157562/c4c2a15e-4056-40a5-89ef-4eda4e96075e)
+
+
 
 # Reference 
 
